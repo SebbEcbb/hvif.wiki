@@ -1,4 +1,4 @@
-HVIF Documentation
+# HVIF Documentation
 
 ## 1. HVIF Strategic Objective
 
@@ -39,5 +39,24 @@ HVIF Documentation
     - When something is done, we log it, and copy the changes to the staging site. There we test de changes locally. 
     - When changes are approved, we sync with the counter repo, and run git status, add, commit & push to update the GitHub repo.
     - Here we keep templates and content ideas, image libraries and all building elements.
+
+## 3. HVIF Working Procedures
+
+- Creating a post
+  - Text
+    - Write the article.
+    - Check the spelling.
+    - Translate to French and other languages.
+  - Images
+    - Chose images
+    - resize and lighten images
+  - Chose a title and create a title.html (from template)
+  - Place text in title.html
+  - Create title-folder in 'articles' directory
+  - Place images in title-directory
+  - Finish layout of post
+  - Add link to article in "Articles" menu and "Articles" page.
+- Tools
+  - Sqouash
 
 
